@@ -1,4 +1,4 @@
-Prince Hubbard - CSD402 - Module 5.2
+Prince Hubbard - CSD402 - Module 5.2 (Revised)
 
 Compile and run from this folder using a Java JDK:
   javac HubbardModule5.java
@@ -10,15 +10,16 @@ Integer smallest: [2, 2] (-12)
 Double largest: [1, 0] (14.6)
 Double smallest: [1, 2] (-9.8)
 
-All four required public static overloaded methods are included.
-Equal values return the first occurrence in row order.
-Non-empty ragged arrays are supported. See source input preconditions.
+Revision: input validation and exception handling
+All four public static overloaded methods validate the input before
+accessing elements. Null arrays, empty arrays, null rows, empty rows,
+and NaN values in double arrays are rejected with clear
+IllegalArgumentException messages. The main method demonstrates five
+invalid inputs, catches the exceptions, and reports them to System.err
+without terminating unexpectedly. Equal values return the first occurrence
+in row order. Non-empty ragged arrays remain supported.
 
-Submission:
-1. Add HubbardModule5.java to module-5 in your course GitHub repository.
-2. Stage, commit, and push the file.
-3. Attach hubbard_mod_5_csd402.zip to the assignment.
-4. Paste your actual GitHub repository URL into the comments area.
+Testing: 40 checks passed, covering all four methods, the original sample
+arrays, ragged arrays, ties, single-element arrays, and invalid inputs.
 
-The separate Documentation Requirements and rubric were not provided.
-Compare the source header and method comments against those requirements.
+Repository: https://github.com/stamina4days/csd-402
